@@ -55,8 +55,12 @@
     /* Latar Belakang Foto Samar */
     .bg-photo-subtle::before {
       content: "";
-      position: fixed;
-      inset: 0;
+      display: block;
+      position: sticky;
+      top: 0;
+      width: 100%;
+      height: 100svh;
+      margin-bottom: -100svh;
       background-image:
         linear-gradient(180deg, rgba(253, 251, 247, 0.62) 0%, rgba(250, 245, 237, 0.68) 55%, rgba(253, 251, 247, 0.72) 100%),
         url("foto-latar.jpeg");
